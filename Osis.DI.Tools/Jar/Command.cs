@@ -5,34 +5,8 @@ using System.Xml;
 
 namespace Osis.DI.Tools.Jar
 {
-    /*
-    명령예시
-    <root>
-      <dataType>xml</dataType>
-      <appCd>sujira</appCd>
-      <svcCd>NHIS</svcCd>
-      <cmdCd>WETC_110</cmdCd>
-      <certInfo>C:\Users\Desktop\수지라샘플인증서.pfx</certInfo>
-      <certPw>0000</certPw>
-      <mdtFirmNm>수지라</mdtFirmNm>
-      <mdtFirmMgmtNo></mdtFirmMgmtNo>
-      <progStat>1</progStat>
-      <fromDate>20241001</fromDate>
-      <toDate>20241031</toDate>
-    </root>
-    */
-    /*
-    명령예시
-    <root>
-      <appCd>sujira</appCd>
-      <svcCd>CERT</svcCd>
-      <cmdCd>EXECUTE</cmdCd>
-      <arg>1</arg>
-      <arg>2</arg>
-      <arg>3</arg>
-      <arg>4</arg>
-    </root>
-    */
+    /* 명령 예시의 실제 테스트 데이터는 공개하지 않습니다. */
+    /* 명령 예시의 실제 테스트 데이터는 공개하지 않습니다. */
     public class Command
     {
         public static string sEOF = "<EOF>";
