@@ -122,6 +122,8 @@ sequenceDiagram
 
 <br/>
 
+Osis.DI.Tools의 통신·파싱·전자서명 및 인증서 처리 엔진의 상세 구현은 공개하지 않습니다. 공개용 메서드 선언과 일부 UI 및 공통 데이터 구조만 유지하며, 비공개 메서드 호출 시 NotSupportedException이 발생할 수 있습니다. 실제 인증서 탐색, 로그인 및 기관 조회는 공개본에서 지원하지 않습니다.
+
 ## 📜 5. 라이선스
 
 이 프로젝트는 **Proprietary Software Notice (독점 소프트웨어)**를 적용합니다.
