@@ -366,7 +366,7 @@ namespace Osis.DI.Tools.Wss.AnysignCert.Cert.Common.Wss.Comwel
         public static string EnvelopIdNumWithPfx(string pfxpath, string serial, string pw)
         {
             string messageUID = CreateMessageUID();
-            // pfxpath 가 "C:\Users\gudtk\…\파일.pfx" 라면…
+            // 인증서 경로 예시는 공개하지 않습니다.
             var safePath = pfxpath.Replace("\\", "\\\\");
             string cmd = "{\n" +
                 "    \"protocolType\": \"general\",\n" +
